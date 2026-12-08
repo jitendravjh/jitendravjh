@@ -6,17 +6,17 @@
 
 ### Portfolio
 
-Everything I build lives on <a href="https://jitendravjh.in"><img src="./badges/transparent/website.svg" alt="jitendravjh.in" width="127" height="28" align="absmiddle" /></a>, along with my r&eacute;sum&eacute;.
+Everything I build lives on <a href="https://jitendravjh.in"><img src="./badges/website-link.svg" alt="jitendravjh.in" width="127" height="28" align="absmiddle" /></a>, along with my r&eacute;sum&eacute;.
 
 ### Connect with me
 
 <p align="center">
-  <a href="https://linkedin.com/in/jitendravjh"><img src="./badges/transparent/linkedin.svg" alt="LinkedIn" width="96" height="28" /></a>
-  <a href="https://github.com/jitendravjh"><img src="./badges/transparent/github.svg" alt="GitHub" width="86" height="28" /></a>
-  <a href="mailto:jitendravjh@gmail.com"><img src="./badges/transparent/email.svg" alt="Email" width="76" height="28" /></a>
+  <a href="https://linkedin.com/in/jitendravjh"><img src="./badges/linkedin-link.svg" alt="LinkedIn" width="96" height="28" /></a>
+  <a href="https://github.com/jitendravjh"><img src="./badges/github-link.svg" alt="GitHub" width="86" height="28" /></a>
+  <a href="mailto:jitendravjh@gmail.com"><img src="./badges/email-link.svg" alt="Email" width="76" height="28" /></a>
 </p>
 
 ### Support
 
-If you find my work helpful, you can send a tip via <a href="https://justathanks.com/jitendravjh"><img src="./badges/transparent/justathanks.svg" alt="JustAThanks" width="126" height="28" align="absmiddle" /></a>.
+If you find my work helpful, you can send a tip via <a href="https://justathanks.com/jitendravjh"><img src="./badges/justathanks-link.svg" alt="JustAThanks" width="126" height="28" align="absmiddle" /></a>.
 <p align="center"><sub>Open to good projects and good conversations.</sub></p>
