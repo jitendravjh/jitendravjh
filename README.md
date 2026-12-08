@@ -21,6 +21,5 @@ Everything I build lives on my site, along with my r&eacute;sum&eacute;.
 </p>
 
 ### Support
-If you find my work helpful, you can send a tip via [JustAThanks](https://justathanks.com/jitendravjh).
-
+If you find my work helpful, you can send a tip via <a href="https://justathanks.com/jitendravjh"><img src="./justathanks-badge.svg" alt="JustAThanks" width="126" height="28" align="absmiddle" /></a>.
 <p align="center"><sub>Open to good projects and good conversations.</sub></p>
